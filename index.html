@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Petualangan Fathir</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Petualangan Fathir</h1>
+            <p class="tagline">Kumpulkan bintang dan hindari rintangan!</p>
+        </header>
+        
+        <div class="game-container">
+            <!-- Layar Start -->
+            <div id="start-screen">
+                <div class="character"></div>
+                <h2>Selamat Datang!</h2>
+                <p>Bantu Fathir mengumpulkan bintang sebanyak mungkin dan hindari semua rintangan.</p>
+                <p>Gunakan tombol kiri dan kanan untuk menggerakkan Fathir.</p>
+                <button class="start-btn" id="start-btn">MULAI PETUALANGAN</button>
+            </div>
+            
+            <!-- Layar Game -->
+            <div id="game-screen">
+                <div class="stats">
+                    <div class="stat">
+                        <i class="fas fa-star"></i>
+                        <span id="score">0</span>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-heart"></i>
+                        <span id="lives">3</span>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-clock"></i>
+                        <span id="time">60</span>
+                    </div>
+                </div>
+                
+                <div class="game-area" id="game-area">
+                    <div class="player" id="player"></div>
+                    <!-- Obstacles and collectibles will be generated here -->
+                </div>
+                
+                <div class="controls">
+                    <div class="control-btn left-btn" id="left-btn">
+                        <i class="fas fa-arrow-left"></i>
+                    </div>
+                    <div class="control-btn right-btn" id="right-btn">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Layar Game Over -->
+            <div id="game-over">
+                <h2 class="game-over-text">GAME OVER</h2>
+                <p>Skor akhir Anda:</p>
+                <p class="final-score" id="final-score">0</p>
+                <button class="restart-btn" id="restart-btn">MAIN LAGI</button>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <p>Dibuat dengan ❤️ oleh Muhammad Harbi | © 2023</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
